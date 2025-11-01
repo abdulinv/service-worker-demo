@@ -1,11 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
-  
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>This is a demo for service worker</h1>
+    <p>
+      What are service workers? <strong>A Service Worker</strong> is a browser feature that
+      allows a JavaScript file to run in a separate thread (outside the main
+      page thread). So this does not have access to DOM or window or document.
+      It acts as a proxy between the web app and the network, enabling features
+      like offline caching, background sync, and push notifications, even when
+      the page is not open. It acts like a proxy between your web app, the
+      browser, and the network.
+    </p>
+    <button id="check-main-js">Check main js file is liked</button>
+    <script src="./index.js"></script>
+  </body>
 </html>
